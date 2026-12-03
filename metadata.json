@@ -1,0 +1,6 @@
+{
+  "name": "Blitz de Validade • IT-0007 | APP Prevenção de Perdas",
+  "description": "Sistema de Blitz de Validade (IT-0007 / POP-0002) para Prevenção de Perdas com coleta por foto, alertas de vencimento, metas horárias do turno, base oficial de fornecedores e bebidas de troca, e guia de bolso POP.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
